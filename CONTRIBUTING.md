@@ -10,7 +10,7 @@ Thank you for contributing to this project.
 
 ## Prerequisites
 
-- Node.js `>=24.0.0`
+- Node.js `>=26.15.1`
 - npm
 - Docker or Colima for local MegaLinter runs
 
@@ -26,6 +26,8 @@ npm run build
 ## Development Standards
 
 - Use TypeScript and existing project conventions
+- Compile with the native TypeScript compiler; keep the TypeScript 6 API alias
+  for ESLint and other tools that require the JavaScript compiler API.
 - Keep changes scoped to the requested task
 - Update relevant documentation when behaviour changes
 - Use clear commit messages (Conventional Commit style is preferred)
