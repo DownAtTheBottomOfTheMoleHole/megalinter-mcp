@@ -683,7 +683,7 @@ async function readTrustedReportFile(
   } catch (error) {
     const maybeErr = error as NodeJS.ErrnoException;
     if (maybeErr.code === "ELOOP") {
-      throw new Error(`Refusing to read report symlink: ${reportFile}`);
+      throw new Error(`Refusing to read report symlink: ${reportFile}`, { cause: error });
     }
     throw error;
   }
@@ -1428,7 +1428,7 @@ async function handleWriteConfigTool(args: ToolArgs) {
   } catch (error) {
     const maybeErr = error as NodeJS.ErrnoException;
     if (maybeErr.code === "ELOOP") {
-      throw new Error("targetPath must not point to a symbolic link");
+      throw new Error("targetPath must not point to a symbolic link", { cause: error });
     }
     throw error;
   }
