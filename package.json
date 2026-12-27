@@ -34,10 +34,10 @@
     "url": "https://github.com/DownAtTheBottomOfTheMoleHole/megalinter-mcp/issues"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "build": "node node_modules/@typescript/native/bin/tsc -p tsconfig.json",
     "dev": "tsx src/index.ts",
     "start": "node dist/index.js",
-    "check": "tsc --noEmit -p tsconfig.json",
+    "check": "node node_modules/@typescript/native/bin/tsc --noEmit -p tsconfig.json",
     "lint": "eslint src",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
@@ -55,10 +55,11 @@
     "@types/node": "26.6.11",
     "@typescript-eslint/eslint-plugin": "8.74.0",
     "@typescript-eslint/parser": "8.74.0",
+    "@typescript/native": "npm:typescript@7.0.2",
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "10.16.0",
     "tsx": "4.23.15",
-    "typescript": "7.0.2",
+    "typescript": "npm:@typescript/typescript6@6.0.2",
     "vitest": "5.1.2"
   },
   "license": "MIT"

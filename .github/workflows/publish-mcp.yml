@@ -88,7 +88,7 @@ jobs:
 
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.0
+          node-version-file: package.json
           cache: npm
 
       - run: npm ci
@@ -120,7 +120,7 @@ jobs:
 
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 24.x
+          node-version-file: package.json
 
       - name: Decide whether to release
         id: release_check
@@ -194,7 +194,7 @@ jobs:
 
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 24.x
+          node-version-file: package.json
           cache: npm
 
       - run: npm ci
@@ -232,7 +232,7 @@ jobs:
 
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 24.x
+          node-version-file: package.json
           registry-url: https://registry.npmjs.org
           cache: npm
 
