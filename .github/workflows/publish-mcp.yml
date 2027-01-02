@@ -40,7 +40,7 @@ jobs:
           fetch-depth: 0
 
       - name: MegaLinter
-        uses: oxsecurity/megalinter@f2fe8c1cba37091848df3e524066c8c23ef353ed # v10
+        uses: oxsecurity/megalinter@60c91534e309b15307197f4edf57a548589a87df # v11
         id: ml
         env:
           VALIDATE_ALL_CODEBASE: ${{ github.event_name == 'schedule' }}
